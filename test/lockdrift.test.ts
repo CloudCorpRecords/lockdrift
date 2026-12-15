@@ -10,7 +10,7 @@ import { checkLockfileDrift } from "../src/lockdrift.js";
 
 const MANIFEST = JSON.stringify({
   name: "@reneturcios/demo",
-  version: "0.1.0",
+  version: "0.1.1",
   dependencies: { "@modelcontextprotocol/sdk": "^1", zod: "^3" },
   devDependencies: { typescript: "^5", tsx: "^4" },
 });
@@ -18,12 +18,12 @@ const MANIFEST = JSON.stringify({
 function lockV3(rootDeps: Record<string, string>, rootDev: Record<string, string>): string {
   return JSON.stringify({
     name: "@reneturcios/demo",
-    version: "0.1.0",
+    version: "0.1.1",
     lockfileVersion: 3,
     packages: {
       "": {
         name: "@reneturcios/demo",
-        version: "0.1.0",
+        version: "0.1.1",
         dependencies: rootDeps,
         devDependencies: rootDev,
       },
